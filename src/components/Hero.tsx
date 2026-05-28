@@ -34,8 +34,8 @@ const Hero = () => {
   ];
 
   const chips = [
-    t('제조·센서 데이터', 'Manufacturing & Sensor Data'),
-    t('스마트제조 / 생산기술', 'Smart Manufacturing / Production Technology'),
+    t('신호 처리 · 경량화', 'Signal Processing · Model Compression'),
+    t('온디바이스 · 엣지 배포', 'On-Device · Edge Deployment'),
     t('실험 설계 · 검증 중심', 'Experiment Design · Validation Focus'),
   ];
 
@@ -54,7 +54,7 @@ const Hero = () => {
           >
             <div className="space-y-4">
               <p className="text-sm font-semibold uppercase tracking-[0.24em] text-slate-500">
-                {t('Manufacturing / Sensor Data AI·SW', 'Manufacturing / Sensor Data AI·SW')}
+                {t('EDGE · SIGNAL · ON-DEVICE ML', 'EDGE · SIGNAL · ON-DEVICE ML')}
               </p>
               <div className="space-y-3">
                 <h1 className="text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
@@ -62,22 +62,22 @@ const Hero = () => {
                 </h1>
                 <h2 className="max-w-4xl text-2xl font-semibold leading-tight text-slate-800 sm:text-3xl lg:text-[2rem]">
                   {t(
-                    '제조·센서 데이터에서 예측 모델, 전송 최적화, 검증 파이프라인을 구현해 온 AI/SW 엔지니어',
-                    'AI/SW engineer focused on predictive models, transmission optimization, and validation pipelines for manufacturing and sensor data'
+                    '제약된 환경에서 신호 처리, 모델 경량화, 온디바이스 배포를 직접 구현해 온 ML 엔지니어',
+                    'ML engineer implementing signal processing, model compression, and on-device deployment under constrained environments'
                   )}
                 </h2>
               </div>
               <div className="max-w-3xl space-y-3 text-base leading-7 text-slate-600 sm:text-lg">
                 <p>
                   {t(
-                    '산업용 밸브 시계열 예측과 LoRa 기반 LPWAN 전송 최적화 프로젝트를 수행하며, 데이터 구조와 운영 제약을 반영한 모델 설계·실험·검증 경험을 쌓았습니다.',
-                    'Through industrial valve forecasting and LoRa-based LPWAN transmission optimization projects, I built experience in model design, experimentation, and validation under real data and operating constraints.'
+                    'LoRa 신호 처리, 페이로드 경량화, 산업용 시계열 예측 프로젝트를 Raspberry Pi 등 실제 디바이스 환경에서 수행하며, 하드웨어 제약을 반영한 모델 설계·실험·검증 경험을 쌓았습니다.',
+                    'Through LoRa signal processing, payload compression, and industrial time-series forecasting projects executed on real devices such as Raspberry Pi, I built experience in model design, experimentation, and validation under hardware constraints.'
                   )}
                 </p>
                 <p>
                   {t(
-                    '수치만 제시하기보다 비교 기준, 실험 조건, 복원 가능성, 현장 적용성을 함께 검토하며 결과를 정리하는 방식을 중요하게 생각합니다.',
-                    'Rather than presenting metrics alone, I focus on organizing results around comparison baselines, experiment conditions, recoverability, and practical applicability.'
+                    '설명하지 못하는 결과는 좋은 결과가 아니라고 생각합니다. 비교 기준, 실험 조건, 복원 가능성, 현장 적용성을 함께 검토하며 모든 수치의 근거를 남기는 방식으로 일합니다.',
+                    'I believe results that cannot be explained are not good results. I work by examining comparison baselines, experiment conditions, recoverability, and practical applicability together, leaving evidence behind every metric.'
                   )}
                 </p>
               </div>

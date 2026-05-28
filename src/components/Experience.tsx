@@ -12,7 +12,7 @@ const Experience = () => {
       period: t('2024.06 - 2026.02', 'Jun 2024 - Feb 2026'),
       location: t('부산, 대한민국', 'Busan, South Korea'),
       bullets: [
-        t('산업용 밸브 유량 예측과 LoRa 통신 개선 프로젝트를 중심으로 제조·센서 데이터 문제를 수행했습니다.', 'Worked on manufacturing and sensor-data problems centered on industrial valve forecasting and LoRa communication improvement.'),
+        t('LoRa 신호 처리·전송 최적화와 산업용 시계열 예측을 중심으로, 디바이스 환경의 데이터 문제를 수행했습니다.', 'Worked on data problems in on-device environments, centered on LoRa signal processing, transmission optimization, and industrial time-series forecasting.'),
         t('데이터 전처리, 모델 설계, 실험 비교, 현장 테스트, 결과 문서화까지 이어지는 방식으로 프로젝트를 진행했습니다.', 'Handled projects end to end across preprocessing, model design, experiment comparison, field testing, and documentation.'),
         t('좋은 수치만 남기기보다 실패 원인과 한계를 함께 정리해 다음 실험의 기준으로 삼았습니다.', 'Documented failure causes and limitations as well as strong results, using them as the basis for subsequent experiments.'),
       ],

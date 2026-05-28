@@ -8,8 +8,8 @@ const About = () => {
     {
       title: t('핵심 경험', 'Core Experience'),
       description: t(
-        '실제 밸브 시계열 데이터 예측과 LoRa 통신 개선 프로젝트를 통해 제조·센서 데이터 문제를 다뤘습니다.',
-        'Worked on manufacturing and sensor-data problems through real valve time-series forecasting and LoRa communication improvement projects.'
+        'LoRa 신호 처리·페이로드 경량화와 산업용 시계열 예측 프로젝트를 통해, 디바이스 환경에서의 데이터 문제를 다뤘습니다.',
+        'Through LoRa signal processing, payload compression, and industrial time-series forecasting projects, I worked on data problems in on-device environments.'
       ),
     },
     {
@@ -22,8 +22,8 @@ const About = () => {
     {
       title: t('적합 직무', 'Best-fit Roles'),
       description: t(
-        '스마트제조, 생산기술, 제조 데이터 분석, 설비·센서 기반 AI/SW처럼 현장 검증이 중요한 역할과 가장 잘 맞습니다.',
-        'I fit best with roles where field validation matters, such as smart manufacturing, production engineering, manufacturing data analysis, and equipment/sensor-based AI/SW.'
+        'Edge AI, 온디바이스 ML, 신호·센서 기반 AI/SW처럼 하드웨어 제약과 현장 검증이 중요한 역할과 가장 잘 맞습니다.',
+        'I fit best with roles where hardware constraints and field validation matter, such as Edge AI, on-device ML, and signal/sensor-based AI/SW.'
       ),
     },
     {
@@ -49,12 +49,12 @@ const About = () => {
             {t('Summary', 'Summary')}
           </p>
           <h2 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
-            {t('제조·센서 데이터 문제를 이렇게 다뤄왔습니다', 'How I have worked on manufacturing and sensor-data problems')}
+            {t('제약된 환경의 데이터 문제를 이렇게 다뤄왔습니다', 'How I have worked on data problems in constrained environments')}
           </h2>
           <p className="text-base leading-7 text-slate-600 sm:text-lg">
             {t(
-                '웹 서비스 전반보다 제조·설비·센서 환경에서의 데이터 처리와 검증형 AI/SW 구현 경험이 더 선명한 편입니다.',
-                'My strongest fit is not generic web development but data handling and validation-oriented AI/SW work in manufacturing, equipment, and sensor environments.'
+                '클라우드 환경보다 저전력·엣지·임베디드처럼 자원이 제한된 환경에서의 모델 구현과 검증 경험이 더 선명한 편입니다.',
+                'My strongest fit is not cloud-scale services but model implementation and validation in resource-constrained environments such as low-power, edge, and embedded devices.'
             )}
           </p>
         </div>

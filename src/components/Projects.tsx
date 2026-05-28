@@ -67,7 +67,7 @@ const Projects = () => {
         '실제 밸브 시계열 데이터의 불연속성과 이상치를 반영해 예측 성능과 안정성을 개선한 프로젝트입니다.',
         'A forecasting project that improved stability and performance by reflecting discontinuities and outliers in real valve time-series data.'
       ),
-      problemType: ['Time Series', 'Manufacturing Data', 'Forecasting', 'Validation'],
+      problemType: ['Time Series', 'Sensor Data', 'Forecasting', 'Validation'],
       period: '2024.07 - 2024.12',
       teamSize: t('개인 연구', 'Individual project'),
       role: t('데이터 분석, 모델 설계, 실험 검증', 'Data analysis, model design, experiment validation'),
@@ -138,8 +138,8 @@ const Projects = () => {
       tier: 'featured',
       title: t('LoRa 손실 환경 전송 최적화', 'LoRa Transmission Optimization in Lossy LPWAN Environments'),
       oneLiner: t(
-        'LPWAN 환경에서 손실로 인한 재전송·대기 전력을 줄이기 위해, LoRa payload를 경량화하고 전송 성공률과 복원 품질을 함께 검증한 프로젝트입니다.',
-        'A project that lightened the LoRa payload to reduce retransmission and waiting energy in lossy LPWAN conditions, while validating both transmission success and restoration quality.'
+        '자원이 제한된 LPWAN 환경에서 학습 기반 압축으로 payload를 경량화하고, 전송 성공률과 복원 품질을 실제 디바이스에서 함께 검증한 프로젝트입니다.',
+        'A project that compressed the LoRa payload via a learned compression model in resource-constrained LPWAN environments, validating both transmission success rate and restoration quality on real devices.'
       ),
       problemType: ['LoRa', 'LPWAN', 'Payload Compression', 'Field Validation'],
       period: '2025.03 - 2025.06',
@@ -229,8 +229,8 @@ const Projects = () => {
       tier: 'supporting',
       title: t('ONNX 변환 기반 추가 검증', 'Additional Validation via ONNX Conversion'),
       oneLiner: t(
-        '기존 압축·복원 모델을 ONNX로 변환해 실행 경로와 입출력 호환성을 추가 검증하고, 모델 이식성을 보강한 보조 프로젝트입니다.',
-        'A supporting project that converted the existing compression and restoration model to ONNX to add runtime and I/O validation, reinforcing model portability.'
+        '위 압축·복원 모델을 ONNX로 변환해 학습 프레임워크 밖에서의 추론 가능성과 모델 이식성을 검증한, 온디바이스 배포를 염두에 둔 후속 작업입니다.',
+        'A follow-up effort aimed at on-device deployment: the compression and restoration model was converted to ONNX to validate inference outside the training framework and confirm portability.'
       ),
       problemType: ['ONNX', 'Additional Validation', 'Model Portability', 'Inference'],
       period: '2026.03 - 2026.04',

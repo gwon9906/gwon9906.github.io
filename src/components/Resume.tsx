@@ -45,8 +45,8 @@ const Resume = () => {
           <h1 className="resume-name">{t('이해권', 'Haegwon Lee')}</h1>
           <div className="resume-title">
             {t(
-              '제조·센서 데이터 AI/SW 프로젝트 포트폴리오',
-              'Manufacturing & Sensor Data AI/SW Project Portfolio'
+              '신호 처리 · 경량화 · 온디바이스 ML 프로젝트 포트폴리오',
+              'Signal Processing · Model Compression · On-Device ML Project Portfolio'
             )}
           </div>
         </div>
@@ -72,8 +72,8 @@ const Resume = () => {
           <h2 className="section-title">{t('포트폴리오 개요', 'Portfolio Overview')}</h2>
           <p className="section-content">
             {t(
-              '제조·센서 데이터와 제약 환경에서의 실험 검증 경험을 보여줄 수 있는 프로젝트 2개를 중심으로 정리했습니다. 각 사례는 문제 정의, 접근, 검증 결과, 그리고 실제 직무와의 연결성을 짧고 명확하게 보여주는 방식으로 구성했습니다.',
-              'This portfolio centers on two projects that demonstrate experimentation and validation with manufacturing/sensor data and constrained environments. Each case is organized to show the problem, approach, validation results, and why the work matters in practice.'
+              '설명하지 못하는 결과는 좋은 결과가 아니라고 생각합니다. 제약된 디바이스 환경에서 신호 처리·경량화·검증 경험을 보여줄 수 있는 프로젝트 2개를 중심으로, 모든 수치의 근거를 남기는 방식으로 정리했습니다. 각 사례는 문제 정의, 접근, 검증 결과, 그리고 실제 직무와의 연결성을 짧고 명확하게 보여주는 방식으로 구성했습니다.',
+              'I believe results that cannot be explained are not good results. This portfolio centers on two projects that demonstrate signal processing, model compression, and validation experience under resource-constrained devices, organized around leaving evidence behind every metric. Each case is organized to show the problem, approach, validation results, and why the work matters in practice.'
             )}
           </p>
           <ul className="resume-list compact-list">
@@ -252,14 +252,14 @@ const Resume = () => {
             </li>
             <li>
               {t(
-                '유량 예측은 실제 산업 데이터를 다루는 전처리·모델링·오차 해석 능력을, LoRa 프로젝트는 제약 환경에서의 구현과 필드 테스트 역량을 보여줍니다.',
-                'The valve project shows preprocessing, modeling, and error interpretation on industrial data, while the LoRa project shows implementation and field validation under constraints.'
+                '유량 예측은 실제 산업 데이터를 다루는 전처리·모델링·오차 해석 능력을, LoRa 프로젝트는 제약된 디바이스 환경에서의 압축 구현과 필드 테스트 역량을 보여줍니다.',
+                'The valve project shows preprocessing, modeling, and error interpretation on industrial data, while the LoRa project shows compression implementation and field validation under resource-constrained device environments.'
               )}
             </li>
             <li>
               {t(
-                '따라서 이 포트폴리오는 제조·센서 데이터 기반 AI/SW 직무에서 요구하는 문제 정의, 구현, 검증 역량을 프로젝트 사례 중심으로 보여주기 위한 자료입니다.',
-                'Taken together, this portfolio is meant to show problem definition, implementation, and validation capabilities for manufacturing and sensor-data AI/SW roles through project cases.'
+                '따라서 이 포트폴리오는 신호 처리·경량화·온디바이스 ML 직무에서 요구하는 문제 정의, 구현, 검증 역량을 프로젝트 사례 중심으로 보여주기 위한 자료입니다.',
+                'Taken together, this portfolio is meant to show problem definition, implementation, and validation capabilities for signal processing, model compression, and on-device ML roles through project cases.'
               )}
             </li>
           </ul>
