@@ -38,7 +38,7 @@ const AckertonPortfolio = () => {
       <article className="resume-page">
         <header className="resume-header">
           <h1 className="resume-name">AI 제조혁신 포트폴리오</h1>
-          <p className="resume-title">이해권 · 제조·센서 데이터 분석 및 현장 검증 프로젝트</p>
+          <p className="resume-title">이해권 · 디바이스 환경 데이터 분석 및 현장 검증 프로젝트</p>
         </header>
 
         <section className="resume-contact">
@@ -59,7 +59,7 @@ const AckertonPortfolio = () => {
         <section className="resume-section">
           <h2 className="section-title">포트폴리오 개요</h2>
           <p className="section-content">
-            이 포트폴리오는 제조·센서 데이터와 제약 환경에서의 실험 검증 경험을 정리한 자료입니다.
+            이 포트폴리오는 제약된 디바이스 환경에서의 신호 처리·경량화·실험 검증 경험을 정리한 자료입니다.
             각 프로젝트는 어떤 문제를 다뤘는지, 어떻게 접근했는지, 어떤 기준으로 결과를 확인했는지를 중심으로 구성했습니다.
           </p>
           <div className="metric-chip-row">

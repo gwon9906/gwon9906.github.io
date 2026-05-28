@@ -57,7 +57,7 @@ const AckertonResume = () => {
         <section className="resume-section">
           <h2 className="section-title">지원 방향</h2>
           <p className="section-content">
-            제조·센서 데이터가 어떤 조건에서 만들어졌는지 확인하고, 실험 기준을 맞춰 결과를 검증해온 경험이 있습니다.
+            디바이스 환경의 데이터가 어떤 조건에서 만들어졌는지 확인하고, 실험 기준을 맞춰 결과를 검증해온 경험이 있습니다.
             산업용 밸브 유량 예측과 LoRa 필드 테스트를 수행하며, 모델 성능뿐 아니라 데이터의 배경과 현장 제약을 함께
             보아야 결과를 설명할 수 있다는 점을 배웠습니다.
           </p>
