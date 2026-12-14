@@ -42,22 +42,30 @@ mark.pb { background: linear-gradient(transparent 52%, rgba(244, 120, 100, .5) 5
   th, td { padding: 7px 12px 7px 0; }
   .tt { font-size: 15px; } .cap { font-size: 14px; } blockquote { font-size: 15px; }
   figure img { max-width: 100%; height: auto; }
+  .toc { display: flex; flex-wrap: wrap; gap: 2px 20px; font-size: 15px; }
+  footer { border-top: 1px solid #ddd; margin-top: 48px; padding-top: 16px; font-size: 14px; color: #666; }
+  a:hover { text-decoration: underline; }
 }
 @media screen and (max-width: 560px) {
   body { padding: 32px 18px 56px; }
+  .toc { flex-direction: column; }
+  figure a::after { content: '그래프를 누르면 크게 보입니다'; display: block; text-align: center; font-size: 12.5px; color: #777; margin-top: 6px; }
   table { width: 100% !important; font-size: 13px; line-height: 1.5; }
   td.n, th.n { white-space: normal; padding-left: 8px; }
 }
+@media print { .toc, footer { display: none; } }
 </style>
 </head>
 <body>
 
-<h1>이해권 포트폴리오</h1>
-<p class="by">브레인크루 AI Research Engineer (Data) 지원 · <a href="https://github.com/gwon9906">github.com/gwon9906</a> · <a href="portfolio.pdf">PDF</a></p>
+<h1 id="top">이해권 포트폴리오</h1>
+<p class="by">브레인크루 AI Research Engineer (Data) 지원 · <a href="https://github.com/gwon9906">github.com/gwon9906</a> · <a href="portfolio.pdf" download="이해권_포트폴리오_브레인크루.pdf">PDF 다운로드</a></p>
 
 <p>지금도 쓰고 있는 채용공고 평가 도구 하나와 연구실에서 시작해 졸업 후 다시 검증한 연구 둘을 담았습니다. 이력서에 적은 숫자를 어떻게 쟀고 어디서 틀렸는지를 주로 적었습니다.</p>
 
-<section>
+<nav class="toc"><a href="#rag">1. 채용공고 LLM 평가와 RAG</a><a href="#lora">2. LoRa 신경망 수신기 검증</a><a href="#valve">3. 밸브 유량 예측 평가</a></nav>
+
+<section id="rag">
 <h2>1. 채용공고 LLM 평가 도구와 RAG</h2>
 <p class="when">2026년 5월부터 운영 중 · 개인 프로젝트</p>
 
@@ -108,20 +116,20 @@ mark.pb { background: linear-gradient(transparent 52%, rgba(244, 120, 100, .5) 5
 <p>임베딩을 두 배 큰 e5-base로 바꿔 봤지만 상위 3개 적중이 88건 중 3건 다른 정도라 e5-small을 그대로 씁니다. 문단을 400자로 더 잘게 나누는 실험은 정답이 여러 조각으로 쪼개져 공정하게 비교할 수 없었고 원래의 900자로 두었습니다.</p>
 </section>
 
-<section class="np">
+<section class="np" id="lora">
 <h2>2. LoRa 신경망 수신기는 정말 더 잘 받는가</h2>
 <p class="when">2025년 9월~2026년 2월 연구실, 2026년 9~11월 졸업 후 재검증 · 개인 연구<br>코드와 결과: <a href="https://github.com/gwon9906/lora-cfo-headroom-map">github.com/gwon9906/lora-cfo-headroom-map</a></p>
 
 <p>LoRa는 잡음보다 약한 신호도 받아 내는 장거리 무선 통신입니다. 연구실에서는 신경망으로 더 약한 신호까지 받아 보려 했고, 데이터에 정보가 없다고 판단해 연구를 접었습니다. 그 결론이 석연치 않아서 졸업 후에 왜 안 됐는지부터 다시 확인했습니다.</p>
 <p>제 실험을 다시 돌려 보니 신경망이 끼어들 여지가 거의 없었습니다. 그런데 공개 벤치마크인 NELoRa-Bench는 신경망이 낫다고 보고합니다. 둘 다 맞을 수는 있는지 확인하려고 벤치마크를 그대로 재현한 다음, 비교 기준으로 쓰인 표준 수신기 코드를 원본 구현과 처리 단계별로 맞춰 봤습니다.</p>
 <p>공개된 코드에는 신호의 <mark class="pb">대역을 제한하고 표본 수를 줄이는 두 단계가 빠져</mark> 있었습니다. 이 단계가 없으면 판정에 들어오는 잡음이 두 배가 되어 이론상 3 dB쯤 손해를 봅니다. 두 단계를 되돌리자 <mark>3.0 dB(95% 신뢰구간 2.5~3.7)가 돌아왔습니다</mark>.</p>
-<figure><img alt="SNR별 심볼 오류율 비교 그래프" src="p3-ser-curves.png" style="width:128mm"></figure>
+<figure><a href="p3-ser-curves.png" target="_blank" rel="noopener" title="그래프 크게 보기"><img alt="SNR별 심볼 오류율 비교 그래프" src="p3-ser-curves.png" style="width:128mm"></a></figure>
 <p class="cap">왼쪽에 있을수록 더 약한 신호에서 같은 오류율에 도달합니다. 파랑이 벤치마크의 비교 기준, 주황이 신경망, 초록이 빠진 단계를 넣은 표준 수신기입니다. 벤치마크와 같은 조건(SF7)에서 학습에 쓰지 않은 패킷으로 평가했습니다.</p>
 <p>단계를 채운 표준 수신기는 신경망보다 1.6~2.0 dB 더 약한 신호에서 같은 오류율에 도달했습니다. 신경망이 불리한 입력을 받아서 진 것일 수도 있어 같은 입력으로 다시 학습시켜 봤는데 그래도 0.79 dB 차이가 남았습니다. 필터를 다른 방식으로 구현했을 때도 결과는 같았습니다.</p>
 <p>제가 확인한 것은 이 벤치마크의 비교 기준 하나입니다. 평가 신호도 실제로 수집한 신호에 잡음을 합성해 더한 것이라 실제 무선 환경의 성능까지 말해 주지는 않습니다. 실험 실행에는 Claude Code를 썼고 연구실 시절의 시뮬레이터와 신경망은 직접 구현했습니다.</p>
 </section>
 
-<section class="np">
+<section class="np" id="valve">
 <h2>3. 밸브 유량 예측 모델의 평가를 다시 설계한 일</h2>
 <p class="when">2024년 7~12월 연구실 과제, 2026년 8~11월 재검증 · 개인 수행</p>
 
@@ -132,10 +140,12 @@ mark.pb { background: linear-gradient(transparent 52%, rgba(244, 120, 100, .5) 5
 
 <h3>예측값으로 센서 고장 찾기</h3>
 <p>이전 숫자는 버리고 새 평가 방식에서 유량 센서 고장을 찾는 실험을 했습니다. 센서 값이 서서히 틀어지는 상황을 합성해 넣고 거짓 알람 비율을 1%로 맞춘 다음, 얼마나 틀어져야 잡아내는지 비교했습니다.</p>
-<figure><img alt="모델별 검출 가능한 최소 드리프트 크기" src="p1-valve-light.svg" style="width:138mm"></figure>
+<figure><a href="p1-valve-light.svg" target="_blank" rel="noopener" title="그래프 크게 보기"><img alt="모델별 검출 가능한 최소 드리프트 크기" src="p1-valve-light.svg" style="width:138mm"></a></figure>
 <p class="cap">평균 유량 대비 몇 % 틀어졌을 때 잡는지 나타냅니다. 작을수록 좋습니다. 선형 회귀는 약 45%라 그림에서 뺐습니다.</p>
 <p>LSTM 하나만 쓰면 부스팅이나 밸브 물리식보다 나을 것이 없었습니다. <mark>8개를 평균하자 약 6~7% 크기에서 잡았습니다</mark>. 남은 문제는 알람 기준입니다. 검증 구간에서 정한 기준을 다른 운전 구간에 그대로 쓰면 거짓 알람이 목표 1%보다 많아져 보정이 더 필요합니다. 여기서 쓴 고장은 모두 합성한 것입니다.</p>
 </section>
+
+<footer><a href="#top">맨 위로</a> · <a href="https://github.com/gwon9906">GitHub</a> · <a href="portfolio.pdf" download="이해권_포트폴리오_브레인크루.pdf">PDF 다운로드</a></footer>
 
 </body>
 </html>
