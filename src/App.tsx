@@ -1,13 +1,5 @@
 import { useState, useEffect } from 'react';
-import Navigation from './components/Navigation';
-import Hero from './components/Hero';
-import About from './components/About';
-import Experience from './components/Experience';
-import TechStack from './components/TechStack';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
-import Education from './components/Education';
-import TableOfContents from './components/TableOfContents';
+import Home from './components/Home';
 import Resume from './components/Resume';
 import CoverLetter from './components/CoverLetter';
 import NaverLabsDataPlatform from './components/NaverLabsDataPlatform';
@@ -81,17 +73,7 @@ function App() {
           <Resume />
         </div>
       ) : (
-        <div className="min-h-screen">
-          <Navigation />
-          <Hero />
-          <About />
-          <Projects />
-          <Experience />
-          <Education />
-          <TechStack />
-          <Contact />
-          <TableOfContents />
-        </div>
+        <Home />
       )}
     </LanguageProvider>
   );
