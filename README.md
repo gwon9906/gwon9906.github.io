@@ -1,48 +1,11 @@
-# Haegwon Lee - AI/ML Engineering Portfolio
+# gwon9906.github.io
 
-AI/ML portfolio focused on smart-manufacturing data, production-technology problems, and field validation.
+이해권 개인 페이지입니다. 프로젝트의 과정과 결과, 한계는 [GitHub 프로필](https://github.com/gwon9906)에 정리해 두었습니다.
 
-## Portfolio Highlights
-
-- LoRa transmission optimization in lossy LPWAN environments  
-  `32B → 20B payload · 100회 전송 기준 29 → 33 · MSE 0.003676`
-- Industrial valve normal-flow forecasting  
-  `MAPE 0.1835 · MAE 0.00394 · Encoder-LSTM + Huber Loss`
-- Ultra-Low SNR LoRa preliminary study  
-  `Dechirp + FFT baseline 재구축 · 실패 원인 문서화`
-
-## Features
-
-- React 18 + TypeScript + Vite 기반 포트폴리오
-- Tailwind CSS 기반 반응형 UI
-- Framer Motion 기반 인터랙션
-- 프로젝트별 문제 정의, 접근, 검증 결과 정리
-
-## Tech Stack
-
-- Frontend: React 18, TypeScript
-- Styling: Tailwind CSS
-- Animation: Framer Motion
-- Icons: Lucide React
-- Build Tool: Vite
-- Deployment: GitHub Pages
-
-## Installation
+React, TypeScript, Vite로 만들었고 `main`에 푸시하면 GitHub Pages로 배포됩니다.
 
 ```bash
 npm install
-```
-
-## Development
-
-```bash
 npm run dev
-```
-
-## Build
-
-```bash
 npm run build
 ```
-
-© 2026 Haegwon Lee. All rights reserved.
